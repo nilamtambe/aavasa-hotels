@@ -1,0 +1,6 @@
+{
+  "name": "AAVASA Hotels",
+  "description": "India, Beautifully Stayed. Discover India's most beautiful heritage palaces, hill retreats, and coastal resorts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
