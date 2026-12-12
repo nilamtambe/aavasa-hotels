@@ -40,16 +40,17 @@ AAVASA Hotels is a Next.js App Router hospitality platform designed for Indian s
 - Email: `hello@aavasa.example`
 - Phone: `+91 00000 00000`
 
-## Demonstration Credentials
+## Demonstration Access
 
-> **Notice:** Authentication, payments, and persistence in this release use client-side `localStorage` strictly for demonstration and evaluation purposes. Replace `/lib/storage/store.ts` with a server database, payment gateway, and encrypted auth provider before production deployment.
+AAVASA Hotels includes separate customer and administration portals for demonstration purposes.
 
-- **Admin Portal (`/admin/login`):**
-  - Email: `admin@aavasa.example`
-  - Password: `Admin@123`
-- **Customer Portal (`/login`):**
-  - Email: `aarav.deshmukh@aavasa.example`
-  - Password: `Guest@123`
+Customer Portal: /login
+
+Admin Portal: /admin/login
+
+Demo login credentials can be shared separately for assignment evaluation.
+
+Security Notice: This project uses demonstration authentication and browser-based localStorage. It is not intended for production use.
 
 ## Running Locally
 
